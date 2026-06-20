@@ -1,0 +1,19 @@
+{
+  "name": "forma-netlify",
+  "version": "1.0.0",
+  "description": "Forma serverless functions — Shopify webhook handler and Lulu status poller",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "jspdf": "^2.5.1",
+    "nodemailer": "^6.9.14",
+    "canvas": "^2.11.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  }
+}

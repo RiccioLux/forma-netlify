@@ -1,0 +1,20 @@
+# Forma — Netlify Configuration
+# Phase 3
+
+[build]
+  functions = "functions"
+  publish   = "public"
+
+[build.environment]
+  NODE_VERSION = "20"
+  SECRETS_SCAN_OMIT_KEYS = "CLOUDFLARE_R2_BUCKET"
+
+# Scheduled functions
+[functions."lulu-status-poll"]
+  schedule = "0 */12 * * *"   # Every 12 hours
+
+# Redirect: /api/* → Netlify functions
+[[redirects]]
+  from   = "/api/*"
+  to     = "/.netlify/functions/:splat"
+  status = 200
